@@ -1,0 +1,8 @@
+# Build / tool artifacts not meant for the repository
+__pycache__/
+*.pyc
+*.log
+diag/
+obj/
+bin/
+
